@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishmi Kavindya | Software Engineering Undergraduate</title>
+    <meta name="description"
+        content="S.A. Vishmi Kavindya Senanayake - Software Engineering Undergraduate at CINEC Campus &amp; Aspiring Full-Stack Developer.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vishmi Kavindya",
+  "jobTitle": "Software Engineering Undergraduate & Aspiring Full-Stack Developer",
+  "sameAs": [
+    "https://www.linkedin.com/in/vishmi-kavindya-a64a5b381",
+    "https://github.com/vishmi-kavindya"
+  ]
+}
+</script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="cv.jpeg">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vishmi Kavindya | Software Engineering Undergraduate">
+    <meta property="og:description"
+        content="S.A. Vishmi Kavindya Senanayake - Software Engineering Undergraduate at CINEC Campus &amp; Aspiring Full-Stack Developer.">
+    <meta property="og:image" content="cv.jpeg">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vishmi Kavindya | Software Engineering Undergraduate">
+    <meta name="twitter:description"
+        content="S.A. Vishmi Kavindya Senanayake - Software Engineering Undergraduate at CINEC Campus &amp; Aspiring Full-Stack Developer.">
+    <meta name="twitter:image" content="cv.jpeg">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=1.2">
+</head>
+
+<body>
+
+    <!-- Custom Glowing Mouse Pointer -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-outline" id="cursorOutline" aria-hidden="true"></div>
+
+    <button id="backToTop" title="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- Background Animation Container -->
+    <canvas id="bg-animation"></canvas>
+
+
+    <nav id="main-nav">
+        <div class="logo">
+            <img src="favicon.svg" alt="VK Logo" class="nav-logo-img">
+            <span>Vishmi</span>
+        </div>
+
+        <div class="menu-icon" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul id="nav-menu">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+
+            <!-- Left Text Content -->
+            <div class="hero-left" data-aos="fade-right">
+                <div class="hero-copy">
+                    <p class="hero-subtitle">Software Engineering Undergraduate &amp; Full-Stack Developer</p>
+                    <h1 class="hero-title">
+                        <span class="hero-title-greeting">Hi, I’m</span>
+                        <span class="hero-title-name main-word">
+                            <span class="first">Vishmi</span>
+                            <span class="second">Kavindya</span>
+                        </span>
+                    </h1>
+                    <p class="hero-description-hero">
+                        Software Engineering undergraduate and aspiring Full-Stack Developer building responsive web
+                        applications with React.js, Next.js, JavaScript, TypeScript, and cloud services.
+                    </p>
+                    <h2 class="typing-text-container">
+                        <span class="static-green">I am a</span> <span class="typing-text"></span>
+                    </h2>
+                </div>
+            </div>
+
+            <!-- Right Image Container -->
+            <div class="hero-right" data-aos="fade-left">
+                <div class="hero-image" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+                    data-tilt-max-glare="0.2">
+                    <img src="cv.jpeg?v=2" alt="Profile Photo" loading="eager"
+                        fetchpriority="high" decoding="async">
+                    <div class="status-badge" id="status-badge">
+                        <span class="status-dot" id="status-dot"></span>
+                        <span id="status-text">Checking...</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="hero-stats-full">
+            <div class="hero-stats">
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <span>8+</span>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="350">
+                    <span>3+</span>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+                    <span>21+</span>
+                    <p>Tech Tools</p>
+                </div>
+                <div class="stat-card rating-card" id="ratingCard" data-aos="fade-up" data-aos-delay="450">
+                    <span id="ratingCount">0.1</span>
+                    <p>Client Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container about-container">
+            <h2 data-aos="fade-up">About <span class="highlight">Me</span></h2>
+            <div class="about-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="about-header">
+                    <span class="about-badge"><i class="fa-solid fa-code"></i> Software Engineering Undergraduate</span>
+                </div>
+
+                <h3 class="about-headline">
+                    Building <span class="highlight">Modern Web &amp; Full-Stack</span> Applications
+                </h3>
+
+                <p class="about-description" style="margin-bottom: 12px;">
+                    I’m a Software Engineering undergraduate at CINEC Campus and an aspiring Full-Stack Developer.
+                </p>
+                <p class="about-description" style="margin-bottom: 12px;">
+                    I have hands-on experience building responsive web applications using React.js, Next.js, JavaScript, and TypeScript. I also work with backend services, RESTful APIs, authentication, real-time features, and databases such as Firebase, MySQL, and MongoDB.
+                </p>
+                <p class="about-description">
+                    I’m passionate about building modern, user-friendly web applications and continuously improving my software development skills.
+                </p>
+
+                <div class="about-features">
+                    <div class="about-feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="feature-text">
+                            <h4>Frontend Engineering</h4>
+                            <p>Responsive, user-friendly interfaces using React.js, Next.js, JavaScript &amp; TypeScript.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="feature-text">
+                            <h4>Backend &amp; Databases</h4>
+                            <p>API integration, authentication, real-time services with Firebase, MySQL, MongoDB &amp; PHP.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <div class="feature-text">
+                            <h4>Agile &amp; Teamwork</h4>
+                            <p>Sprint planning, task delegation, requirements gathering &amp; clean, maintainable code.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-quick-info">
+                    <span class="info-pill"><i class="fa-solid fa-graduation-cap"></i> CINEC Campus</span>
+                    <span class="info-pill"><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka</span>
+                    <span class="info-pill highlight-pill"><i class="fa-solid fa-circle-check"></i> Open to
+                        Opportunities</span>
+                </div>
+
+                <div class="about-btns">
+                    <a href="#projects" class="about-btn-primary">
+                        <i class="fa-solid fa-rocket"></i> Explore My Work
+                    </a>
+                    <a href="#contact" class="about-btn-secondary">
+                        <i class="fa-solid fa-paper-plane"></i> Let's Connect
+                    </a>
+                    <a href="vishmi-cv.pdf" class="about-btn-secondary" download>
+                        <i class="fa-solid fa-download"></i> RESUME
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-padding">
+        <div class="container edu-container">
+            <h2 data-aos="fade-up">Education<span class="highlight"> &amp; Certifications</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="50">Academic foundation, technical diplomas
+                &amp; verified certifications</p>
+
+            <div class="timeline-container">
+                <!-- Milestone 1: Primary Academic Degree -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="edu-card-header">
+                            <div class="edu-role-info">
+                                <span class="edu-date-badge" id="edu-date"><i class="fa-solid fa-calendar-days"></i>
+                                    2024 - Present</span>
+                                <span class="edu-status-pill in-progress"><span class="pulse-dot"></span> In
+                                    Progress</span>
+                            </div>
+                            <h3 class="edu-title">BSc (Hons) in Software Engineering</h3>
+                            <h4 class="edu-institution"><i class="fa-solid fa-building-columns"></i> CINEC Campus</h4>
+                        </div>
+                        <p class="edu-description">
+                            Key coursework in Data Structures &amp; Algorithms, Software Construction &amp; Evolution,
+                            Software Quality Assurance, Database Management Systems, Mobile Computing, Advanced Web
+                            Technologies, and Software Testing.
+                        </p>
+                        <div class="edu-tags">
+                            <span><i class="fa-solid fa-code"></i> Data Structures &amp; Algorithms</span>
+                            <span><i class="fa-solid fa-globe"></i> Advanced Web Tech</span>
+                            <span><i class="fa-solid fa-database"></i> Database Systems</span>
+                            <span><i class="fa-solid fa-vial-circle-check"></i> SQA &amp; Testing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 2: IT Diploma & A/L -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="edu-card-header">
+                            <div class="edu-role-info">
+                                <span class="edu-date-badge"><i class="fa-solid fa-calendar-days"></i> 2021 - 2023</span>
+                                <span class="edu-status-pill completed"><i class="fa-solid fa-check-double"></i>
+                                    Completed</span>
+                            </div>
+                            <h3 class="edu-title">IT Diploma &amp; G.C.E. Advanced Level</h3>
+                            <h4 class="edu-institution"><i class="fa-solid fa-school"></i> Esoft Metro Campus (2023) &amp;
+                                Seethawaka National College (2021)</h4>
+                        </div>
+                        <p class="edu-description">
+                            Completed an IT Diploma at Esoft Metro Campus building core programming and computing
+                            foundations, following G.C.E. Advanced Level studies at Seethawaka National College.
+                        </p>
+                        <div class="edu-tags">
+                            <span><i class="fa-solid fa-code"></i> Java &amp; Python</span>
+                            <span><i class="fa-solid fa-laptop"></i> Web Fundamentals</span>
+                            <span><i class="fa-solid fa-database"></i> SQL &amp; Databases</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milestone 3: Certifications & Workshops -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot-wrapper">
+                        <div class="timeline-dot">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="edu-card-header">
+                            <div class="edu-role-info">
+                                <span class="edu-date-badge"><i class="fa-solid fa-calendar-days"></i> 2026</span>
+                                <span class="edu-status-pill self-growth"><i class="fa-solid fa-certificate"></i>
+                                    Certified</span>
+                            </div>
+                            <h3 class="edu-title">Technical Certifications &amp; Workshops</h3>
+                            <h4 class="edu-institution"><i class="fa-solid fa-book-open-reader"></i> Cisco,
+                                UniAthena &amp; CINEC Campus</h4>
+                        </div>
+                        <p class="edu-description">
+                            Basics of SQL Statements &amp; Indexes (UniAthena / Cambridge International Qualifications UK,
+                            Mar 2026), IT Customer Support Basics (Cisco Networking Academy, Jan 2026), and CIRS 2026
+                            Workshop on Authentic Learning at CINEC Campus.
+                        </p>
+                        <div class="edu-tags">
+                            <span><i class="fa-solid fa-database"></i> SQL &amp; Indexes</span>
+                            <span><i class="fa-solid fa-headset"></i> Cisco IT Support</span>
+                            <span><i class="fa-solid fa-people-group"></i> CIRS 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="section-padding">
+        <div class="container skills-container">
+            <h1 data-aos="fade-up" class="skills-title">
+                <span class="stroke-text">Technical</span> <br>
+                <span class="solid-text">Expertise</span>
+            </h1>
+
+            <div class="skills-orbit-wrapper" data-aos="zoom-in" data-aos-delay="200">
+                <div class="orbit-center">
+                    <img src="cv.jpeg?v=2" alt="Profile Photo">
+                </div>
+                <div class="orbit-ring orbit-ring-1">
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-html5"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-js"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-react"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-angular"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-php"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-node-js"></i></div>
+                    </div>
+                </div>
+                <div class="orbit-ring orbit-ring-2">
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-python"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-java"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-solid fa-c"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="devicon-flutter-plain"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-android"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-docker"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-github"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-brands fa-unity"></i></div>
+                    </div>
+                </div>
+                <div class="orbit-ring orbit-ring-3">
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                                alt="MySQL"></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-solid fa-fire"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+                                alt="SQL Server"></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-solid fa-leaf"></i></div>
+                    </div>
+                    <div class="orbit-pos">
+                        <div class="orbit-icon"><i class="fa-solid fa-code"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section id="projects" class="section-padding">
+        <h2 data-aos="fade-up">GitHub <span class="highlight">Projects</span></h2>
+        <div id="project-list" class="project-container">
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="50">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-seedling"></i>
+                        <span>B2B Marketplace</span>
+                    </div>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="card-content">
+                    <h3>KethPiyasa</h3>
+                    <p>Direct Farmer-to-Buyer B2B Agricultural Marketplace featuring bulk listings, price negotiation, harvest booking, and escrow settlements.</p>
+                    <div class="tech-stack">
+                        <span class="tech-react">Next.js</span>
+                        <span class="tech-react">React</span>
+                        <span class="tech-firebase">Firebase</span>
+                        <span class="tech-css">Tailwind</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/KethPiyasa" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <a href="https://keth-piyasa.vercel.app" target="_blank" rel="noopener"
+                            class="link-btn demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-id-card"></i>
+                        <span>Digital Identity</span>
+                    </div>
+                    <span class="badge badge-python">System</span>
+                </div>
+                <div class="card-content">
+                    <h3>National E-ID System</h3>
+                    <p>Secure National Electronic Identity Management System for Sri Lanka built using React, Firebase Firestore, and modern web technologies.</p>
+                    <div class="tech-stack">
+                        <span class="tech-react">React</span>
+                        <span class="tech-js">JavaScript</span>
+                        <span class="tech-firebase">Firestore</span>
+                        <span class="tech-css">CSS3</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/National-E-ID-System" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-cloud-bolt"></i>
+                        <span>Weather &amp; Alerts</span>
+                    </div>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="card-content">
+                    <h3>Hyperlocal Weather &amp; Alert App</h3>
+                    <p>Real-time hyperlocal weather impact and community disaster alert web platform with interactive maps and Firebase integration.</p>
+                    <div class="tech-stack">
+                        <span class="tech-react">React</span>
+                        <span class="tech-js">JavaScript</span>
+                        <span class="tech-firebase">Firebase</span>
+                        <span class="tech-css">CSS3</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/-Hyperlocal-Weather-Impact-and-Community-Alert-Web-App"
+                            target="_blank" rel="noopener" class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <a href="https://hyperlocal-weather-impact-and-commu-three.vercel.app" target="_blank"
+                            rel="noopener" class="link-btn demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Cloud Kitchen</span>
+                    </div>
+                    <span class="badge badge-python">Full-Stack</span>
+                </div>
+                <div class="card-content">
+                    <h3>UrbanEats</h3>
+                    <p>Database-driven cloud kitchen platform supporting registration, menu &amp; inventory management, order tracking, payments, and reporting.</p>
+                    <div class="tech-stack">
+                        <span class="tech-php">PHP</span>
+                        <span class="tech-mysql">MySQL</span>
+                        <span class="tech-html">HTML5</span>
+                        <span class="tech-css">CSS3</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/UrbanEats" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span>E-Commerce</span>
+                    </div>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="card-content">
+                    <h3>Zenvy</h3>
+                    <p>Modern, user-friendly e-commerce website enabling customers to browse products, inspect details, manage a cart, and shop seamlessly.</p>
+                    <div class="tech-stack">
+                        <span class="tech-html">HTML5</span>
+                        <span class="tech-css">CSS3</span>
+                        <span class="tech-js">JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/Zenvy" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <a href="https://vishmi-kavindya.github.io/Zenvy/" target="_blank" rel="noopener"
+                            class="link-btn demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-landmark"></i>
+                        <span>Mobile App</span>
+                    </div>
+                    <span class="badge badge-apk">Mobile</span>
+                </div>
+                <div class="card-content">
+                    <h3>Sri Lanka Heritage App</h3>
+                    <p>Cross-platform mobile application built with Expo and React Native for exploring Sri Lankan heritage sites with location &amp; media support.</p>
+                    <div class="tech-stack">
+                        <span class="tech-react">React Native</span>
+                        <span class="tech-flutter">Expo</span>
+                        <span class="tech-python">TypeScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/srilanka-heritage-app" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Management</span>
+                    </div>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="card-content">
+                    <h3>EMPS Project</h3>
+                    <p>Employee and project management web application built with PHP and responsive CSS styling.</p>
+                    <div class="tech-stack">
+                        <span class="tech-php">PHP</span>
+                        <span class="tech-css">CSS3</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/emps-project" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <a href="https://vishmi-kavindya.github.io/emps-project/" target="_blank" rel="noopener"
+                            class="link-btn demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="card-image">
+                    <div class="project-banner-placeholder">
+                        <i class="fa-solid fa-film"></i>
+                        <span>Movie App</span>
+                    </div>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="card-content">
+                    <h3>Cinemate</h3>
+                    <p>Modern movie browsing platform featuring a sleek dark UI and responsive layouts built with core web technologies.</p>
+                    <div class="tech-stack">
+                        <span class="tech-html">HTML5</span>
+                        <span class="tech-css">CSS3</span>
+                        <span class="tech-js">JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/vishmi-kavindya/Cinemate" target="_blank" rel="noopener"
+                            class="link-btn github">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <a href="https://vishmi-kavindya.github.io/Cinemate/" target="_blank" rel="noopener"
+                            class="link-btn demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="section-padding">
+        <div class="container contact-container">
+
+
+            <!-- Unified Cyber Glass Contact Card (Combined Master Card) -->
+            <div class="cyber-contact-master-card" data-aos="fade-up" data-aos-delay="100">
+                <!-- Centered Cyber Header -->
+                <div class="cyber-contact-header">
+                    <h3 class="cyber-contact-title">GET IN <span
+                            style="color:#0ea5e9;text-shadow:0 0 12px rgba(14, 165, 233,0.7);">TOUCH</span></h3>
+                    <p class="cyber-contact-subtitle">LET'S BUILD SOMETHING EXTRAORDINARY</p>
+                </div>
+
+                <!-- Inner Layout: Left Contact/Social Stack & Right Cyber Form -->
+                <div class="cyber-contact-body">
+                    <!-- Left: Contact & Social Stack -->
+                    <div class="cyber-contact-left">
+                        <a href="https://github.com/vishmi-kavindya" target="_blank" rel="noopener"
+                            class="cyber-social-row">
+                            <div class="cyber-icon-box github-box">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <div class="cyber-row-text">
+                                <span class="cyber-row-title">GitHub</span>
+                                <span class="cyber-row-subtitle">vishmi-kavindya</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/vishmi-kavindya-a64a5b381" target="_blank"
+                            rel="noopener" class="cyber-social-row">
+                            <div class="cyber-icon-box linkedin-box">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div class="cyber-row-text">
+                                <span class="cyber-row-title">LinkedIn</span>
+                                <span class="cyber-row-subtitle">Vishmi Kavindya</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:vishmikavindya722@gmail.com" class="cyber-social-row">
+                            <div class="cyber-icon-box email-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="cyber-row-text">
+                                <span class="cyber-row-title">Email</span>
+                                <span class="cyber-row-subtitle">vishmikavindya722@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <div class="cyber-social-row location-row">
+                            <div class="cyber-icon-box location-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="cyber-row-text">
+                                <span class="cyber-row-title">Location</span>
+                                <span class="cyber-row-subtitle">Colombo, Sri Lanka (GMT +5:30)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Cyber Form -->
+                    <div class="cyber-contact-right">
+                        <form id="contact-form" class="cyber-form">
+                            <div class="cyber-field">
+                                <input type="text" id="user_name" name="user_name" placeholder="Name" required
+                                    autocomplete="name">
+                            </div>
+
+                            <div class="cyber-field">
+                                <input type="email" id="user_email" name="user_email" placeholder="Email" required
+                                    autocomplete="email">
+                            </div>
+
+                            <div class="cyber-field">
+                                <textarea id="user_message" name="message" placeholder="Message" rows="4"
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" id="send-btn" class="cyber-send-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="modern-footer">
+        <div class="footer-container">
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/vishmi-kavindya-a64a5b381" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/vishmi-kavindya" target="_blank" rel="noopener" aria-label="GitHub"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="mailto:vishmikavindya722@gmail.com" aria-label="Email"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p>&copy; Vishmi Kavindya. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>
