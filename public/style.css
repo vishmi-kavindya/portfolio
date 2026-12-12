@@ -1,4 +1,4 @@
-﻿html {
+html {
     scroll-behavior: smooth;
 }
 
@@ -1391,7 +1391,7 @@ nav ul li a.active::after {
     justify-content: center;
     align-items: center;
     width: 100%;
-    max-width: 450px;
+    max-width: 360px;
     transform-style: preserve-3d;
     animation: float 4s ease-in-out infinite;
 }
@@ -1409,12 +1409,14 @@ nav ul li a.active::after {
 
 .hero-image img {
     width: 100% !important;
-    max-width: 420px !important;
+    max-width: 340px !important;
     height: auto !important;
     object-fit: contain;
     display: block;
     filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.6));
     transform: translateZ(30px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
 }
 
 @media (max-width: 768px) {
@@ -1450,13 +1452,13 @@ nav ul li a.active::after {
 
     .hero-image {
         width: 100%;
-        max-width: 280px;
+        max-width: 240px;
         margin: 0 auto;
     }
 
     .hero-image img {
         width: 100% !important;
-        max-width: 260px !important;
+        max-width: 225px !important;
         height: auto !important;
         object-fit: contain;
     }
