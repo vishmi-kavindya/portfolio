@@ -30,21 +30,56 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// 2. Contact Form (Opens user's email client addressed to Vishmi)
+// 2. Contact Form via FormSubmit (sends directly to vishmikavindya722@gmail.com)
 const contactForm = document.getElementById('contact-form');
+const sendBtn = document.getElementById('send-btn');
 
-if (contactForm) {
-    contactForm.addEventListener('submit', function(event) {
+if (contactForm && sendBtn) {
+    const defaultBtnHtml = sendBtn.innerHTML;
+
+    contactForm.addEventListener('submit', async function(event) {
         event.preventDefault();
 
         const name = (document.getElementById('user_name')?.value || '').trim();
         const email = (document.getElementById('user_email')?.value || '').trim();
         const message = (document.getElementById('user_message')?.value || '').trim();
 
-        const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-        window.location.href = `mailto:vishmikavindya722@gmail.com?subject=${subject}&body=${body}`;
-        contactForm.reset();
+        sendBtn.innerHTML = "Sending... <i class='fa-solid fa-spinner fa-spin'></i>";
+        sendBtn.style.opacity = "0.7";
+        sendBtn.disabled = true;
+
+        try {
+            const response = await fetch("https://formsubmit.co/ajax/vishmikavindya722@gmail.com", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                },
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    message: message,
+                    _subject: `Portfolio Inquiry from ${name}`,
+                    _replyto: email,
+                    _template: "table"
+                })
+            });
+
+            const data = await response.json().catch(() => ({}));
+            if (response.ok && (data.success === true || data.success === "true")) {
+                alert("Thank you! Your message has been sent successfully.");
+                contactForm.reset();
+            } else {
+                alert(data.message || "Sorry, the message could not be sent right now. Please try again.");
+            }
+        } catch (error) {
+            console.error("FormSubmit Error:", error);
+            alert("Network error: could not send message. Please check your internet connection and try again.");
+        } finally {
+            sendBtn.innerHTML = defaultBtnHtml;
+            sendBtn.style.opacity = "1";
+            sendBtn.disabled = false;
+        }
     });
 }
 
