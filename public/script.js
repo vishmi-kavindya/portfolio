@@ -163,7 +163,7 @@ if (heroRight && heroImage) {
 
 document.addEventListener('DOMContentLoaded', () => {
     const ratingCard = document.getElementById('ratingCard');
-    const ratingCount = document.getElementById('ratingCount');
+    const ratingCount = document.getElementById('ratingCount'); if (!ratingCard || !ratingCount) return;
 
     //  Save  Rating 
     const savedRating = localStorage.getItem('clientRating');
